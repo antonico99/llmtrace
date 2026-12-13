@@ -1,6 +1,6 @@
 # llmtrace
 
-[![CI](https://github.com/YOUR_USERNAME/llmtrace/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/llmtrace/actions)
+[![CI](https://github.com/antonico99/llmtrace/actions/workflows/ci.yml/badge.svg)](https://github.com/antonico99/llmtrace/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
