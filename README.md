@@ -1,6 +1,6 @@
 # llmtrace
 
-[![CI](https://github.com/antonico99/llmtrace/actions/workflows/ci.yml/badge.svg)](https://github.com/antonico99/llmtrace/actions)
+[![CI](https://github.com/antonico99/rag-eval-bench/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/antonico99/rag-eval-bench/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
